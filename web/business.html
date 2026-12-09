@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Business | SmartCity</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <aside id="side"></aside>
+  <div class="page">
+    <header id="top"></header>
+    <main>
+      <div class="head">
+        <div class="icon" style="background: #d9ecdf" data-i="businesses"></div>
+        <div><h1>Business</h1><p>Business centres and industries of the city.</p></div>
+      </div>
+      <div id="message" class="message"></div>
+      <div class="toolbar">
+        <input id="search" placeholder="Search..." oninput="showPlaces()">
+        <select id="type"></select>
+      </div>
+      <div class="grid" id="list"></div>
+    </main>
+    <footer id="foot"></footer>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/business.js"></script>
+  <script src="js/places.js"></script>
+</body>
+</html>
